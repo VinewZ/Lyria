@@ -39,4 +39,9 @@ export default defineConfig({
     crxI18n({ localize, src: './src/locales' }),
   ],
   publicDir: resolve(__dirname, 'public'),
+  resolve: {
+    alias: {
+      '@': resolve(__dirname, 'src'),
+    }
+  }
 });

@@ -1,5 +1,4 @@
-@import "tailwindcss";
-
-.your-class {
-    color: aliceblue;
+.MuiTabs-scrollButtons.Mui-disabled {
+  opacity: 0.3;
 }
+

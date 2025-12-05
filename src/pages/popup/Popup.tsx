@@ -1,5 +1,5 @@
 import React from 'react';
-import logo from '@assets/img/logo.svg';
+import logo from '@/assets/img/logo.svg';
 
 export default function Popup() {
   return (
@@ -10,14 +10,14 @@ export default function Popup() {
           Edit <code>src/pages/popup/Popup.jsx</code> and save to reload.
         </p>
         <a
-          className="text-blue-400"
+          className="bg-blue-500"
           href="https://reactjs.org"
           target="_blank"
           rel="noopener noreferrer"
         >
           Learn React!
         </a>
-        <p>Popup styled with TailwindCSS!</p>
+        <p className='text-5xl'>Popup styled with TailwindCSS!</p>
       </header>
     </div>
   );
